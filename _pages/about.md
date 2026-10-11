@@ -19,7 +19,7 @@ redirect_from:
 
 I am currently a researcher at Xiaohongshu (RedNote) [Dots Studio](https://studio.dots.ai/) through the **REDstar Talent Program**, working on large language model foundation systems. During my undergraduate studies at SJTU Zhiyuan College (Honors Program, Top 10%), I was fortunate to collaborate with and be mentored by [Prof. Philip S. Yu](https://cs.uic.edu/profiles/philip-yu/), [Prof. Bingsheng He](https://www.comp.nus.edu.sg/~hebs/), [Prof. Shuai Li](https://shuaili8.github.io/), [Prof. Bao-Liang Lu](https://bcmi.sjtu.edu.cn/~blu/), and [Prof. Wei-Long Zheng](https://weilongzheng.github.io/).
 
-My research has appeared at KDD, EMNLP (main), NeurIPS, and **ICLR (Oral)**. I serve as a reviewer for **ICLR 2026**, **NeurIPS 2026** and **ACL Rolling Review (ARR, August 2026)**. I am also a competitive programmer with multiple Gold Medals in **ICPC** and **CCPC**, mentored by [Prof. Yong Yu](https://apex.sjtu.edu.cn/members/yyu).
+My research has appeared at KDD, EMNLP (main), NeurIPS, and **ICLR (Oral)**. I serve as a reviewer for **ICLR 2026**, **NeurIPS 2026 (Top Reviewer)** and **ACL Rolling Review (ARR, August 2026)**. I am also a competitive programmer with multiple Gold Medals in **ICPC** and **CCPC**, mentored by [Prof. Yong Yu](https://apex.sjtu.edu.cn/members/yyu).
 
 Feel free to reach out if you'd like to chat!
 
@@ -194,7 +194,7 @@ _NeurIPS 2024_
 
 # 🌍 Services
 
-Invited as reviewer: [ICLR 2026](https://iclr.cc/Conferences/2026), [NeurIPS 2026](https://neurips.cc/Conferences/2026), [ARR 2026 August](https://aclrollingreview.org/), [EMBC 2025](https://embc.embs.org/2025/), [AI4MATH @ ICML 2025](https://sites.google.com/view/ai4mathworkshopicml2025)
+Invited as reviewer: [ICLR 2026](https://iclr.cc/Conferences/2026), [NeurIPS 2026](https://neurips.cc/Conferences/2026) (**Top Reviewer**), [ARR 2026 August](https://aclrollingreview.org/), [EMBC 2025](https://embc.embs.org/2025/), [AI4MATH @ ICML 2025](https://sites.google.com/view/ai4mathworkshopicml2025)
 
 <style>
 .experience-box {
@@ -308,6 +308,7 @@ Research Advisors: [Prof. Shuai Li](https://shuaili8.github.io/), [Prof. Bao-Lia
 # 🎖 Selected Honors and Awards
 _Click <a href="assets/pdf/certificates.pdf">here</a> to view all certificates_
 
+- *2026.10* <strong> Top Reviewer </strong> of NeurIPS 2026.
 - *2025.12* Zhiyuan Honors Scholarship.
 - *2025.12* Academic Excellence Scholarship, SJTU (Top 10%, ranked 2nd overall).
 - *2025.10* Zhiyuan Overseas Research Scholarship.
