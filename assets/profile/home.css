@@ -58,7 +58,8 @@ nav a[aria-current], nav a:hover, #theme:hover, .social a:hover, h3 a:hover { co
 .intro { display: grid; grid-template-columns: 64% 30%; justify-content: space-between; align-items: start; padding-block: 64px 52px; }
 .position { text-wrap: balance; font-size: 1.215rem; line-height: 1.45; font-weight: 520; letter-spacing: -.018em; color: var(--ink); margin-top: 4px; }
 .portrait { grid-area: 1/2/3/3; align-self: center; position: relative; isolation: isolate; }
-.portrait img { width: 83%; height: auto; margin: auto; border-radius: 50%; }
+.portrait-crop { width: 83%; margin: auto; border-radius: 50%; overflow: hidden; }
+.portrait img { width: 100%; height: auto; transform: scale(1.2); transform-origin: 48% 42%; }
 .portrait::before { content: ""; position: absolute; inset: -19% -7%; z-index: -1; background: url(orbit.svg) center/contain no-repeat; }
 [data-theme=dark] .portrait::before { filter: brightness(1.65); }
 .bio { font-size: 1.065rem; letter-spacing: -.006em; text-wrap: pretty; }
@@ -158,7 +159,7 @@ footer { padding-block: 24px 38px; }
   h1 { font-size: clamp(2.6rem,9.9vw,3.7rem); }
   .position { font-size: .982rem; }
   .portrait { grid-row: 1; }
-  .portrait img { width: 88%; }
+  .portrait-crop { width: 88%; }
   .portrait::before { inset: -22% -11%; }
   .bio { grid-column: 1/-1; }
   .bio p:first-child { margin-top: 21px; }
