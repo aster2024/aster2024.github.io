@@ -1,12 +1,4 @@
 # Keep the entries in reading order. An asterisk marks an equal contribution.
-- id: verdicts
-  venue: arXiv
-  year: 2026
-  title: "Same Papers, Different Verdicts: Tracing Version Drift in LLM Peer Review"
-  authors: Jizhou Guo
-  summary: "I tested 20 models as peer reviewers. On the same 183 papers, Claude Opus 4.6 recommended acceptance for 62% and Opus 5.5 for 10%."
-  paper: https://arxiv.org/abs/2611.20608
-  selected: true
 - id: swift
   venue: KDD
   year: 2026

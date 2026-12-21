@@ -56,7 +56,7 @@ nav a[aria-current], nav a:hover, #theme:hover, .social a:hover, h3 a:hover { co
 
 /* Profile */
 .intro { display: grid; grid-template-columns: 64% 30%; justify-content: space-between; align-items: start; padding-block: 64px 52px; }
-.position { font-size: 1.215rem; line-height: 1.45; font-weight: 520; letter-spacing: -.018em; color: var(--ink); margin-top: 4px; }
+.position { text-wrap: balance; font-size: 1.215rem; line-height: 1.45; font-weight: 520; letter-spacing: -.018em; color: var(--ink); margin-top: 4px; }
 .portrait { grid-area: 1/2/3/3; align-self: center; position: relative; isolation: isolate; }
 .portrait img { width: 83%; height: auto; margin: auto; border-radius: 50%; }
 .portrait::before { content: ""; position: absolute; inset: -19% -7%; z-index: -1; background: url(orbit.svg) center/contain no-repeat; }
