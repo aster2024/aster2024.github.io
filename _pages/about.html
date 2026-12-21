@@ -1,0 +1,34 @@
+---
+layout: profile
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+---
+{% assign me = site.author %}
+<section class="intro" aria-labelledby="name">
+  <div class="identity">
+    <h1 id="name">{{ me.name }}</h1>
+    <div class="position">Researcher at <a href="https://studio.dots.ai/">Dots Studio</a>, Xiaohongshu (RedNote)</div>
+  </div>
+  <div class="portrait">
+    <img src="/{{ me.avatar }}" width="1400" height="1400" fetchpriority="high" alt="Portrait of Jizhou Guo">
+  </div>
+  <div class="bio">
+    <p>I study how to select web data for pretraining language models. I also work on efficient reasoning, model evaluation, and human–agent collaboration.</p>
+    <p>I earned my B.S. in Mathematics and Applied Mathematics at Shanghai Jiao Tong University’s <a href="https://zhiyuan.sjtu.edu.cn/">Zhiyuan College</a>.</p>
+    <div class="contact">
+      <a href="mailto:{{ me.email }}"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>{{ me.email }}</a>
+      <span><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>{{ me.location }}</span>
+    </div>
+    <div class="social">
+      <a href="{{ me.googlescholar }}"><svg class="ic" aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a>
+      <a href="https://github.com/{{ me.github }}"><svg class="ic" aria-hidden="true"><use href="#i-git"/></svg>GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ me.linkedin }}/"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+      <a href="https://x.com/{{ me.twitter }}" aria-label="X, @{{ me.twitter }}"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>@{{ me.twitter }}</a>
+    </div>
+  </div>
+</section>
+{% include updates.html %}
+{% include publications.html %}
+{% include background.html %}

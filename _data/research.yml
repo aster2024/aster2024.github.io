@@ -1,0 +1,102 @@
+# Keep the entries in reading order. An asterisk marks an equal contribution.
+- id: verdicts
+  venue: arXiv
+  year: 2026
+  title: "Same Papers, Different Verdicts: Tracing Version Drift in LLM Peer Review"
+  authors: Jizhou Guo
+  summary: "I tested 20 models as peer reviewers. On the same 183 papers, Claude Opus 4.6 recommended acceptance for 62% and Opus 5.5 for 10%."
+  paper: https://arxiv.org/abs/2611.20608
+  selected: true
+- id: swift
+  venue: KDD
+  year: 2026
+  title: Mining Intrinsic Rewards from LLM Hidden States for Efficient Best-of-N Sampling
+  authors: Jizhou Guo, Zhaomin Wu, Hanchen Yang, Philip S. Yu
+  summary: "SWIFT ranks answers using a language model’s hidden states. On MATH, it achieved 12.7% higher accuracy than EurusRM-7B with less than 0.005% of its parameters."
+  paper: https://arxiv.org/abs/2505.12225
+  links:
+    Code: https://github.com/aster2024/SWIFT
+    HF Daily: https://huggingface.co/papers/2505.12225
+    AI Era: https://mp.weixin.qq.com/s/ka5bndnjGxux3qyOnz6Yeg
+  figure: swift.png
+  selected: true
+- id: dna
+  venue: ICLR
+  year: 2026
+  distinction: Oral · Top 1%
+  title: "LLM DNA: Tracing Model Evolution via Functional Representations"
+  authors: Zhaomin Wu, Haodong Zhao, Ziyang Wang, Jizhou Guo, Qian Wang, Bingsheng He
+  summary: "We traced the lineage of 305 language models using signatures extracted from their behavior, with no additional training."
+  paper: https://arxiv.org/abs/2509.24496
+  links:
+    AI Era: https://mp.weixin.qq.com/s/p-F7qQzDRgwOQTfl1WIL8A
+  figure: llm_dna.png
+  selected: true
+- id: has
+  venue: arXiv
+  year: 2026
+  title: "HAS-Bench: Evaluating LLM-Based Human-Agent Systems under Configurable Human Participation"
+  authors: Yaozu Wu*, Wei-Chieh Huang*, Jizhou Guo*, Dongyuan Li, Renhe Jiang, Henry Peng Zou, Chunyu Miao, Shanghao Li, Weizhi Zhang, WeiWei Ye, Yankai Chen, Meng Zhang, Xue Liu, Philip S. Yu
+  summary: "Across six domains, we varied how much people helped AI agents and measured when that help led to task completion or recovery from errors."
+  paper: https://arxiv.org/abs/2607.04329
+  figure: has_bench.png
+  selected: true
+- id: llamdex
+  venue: EMNLP
+  year: 2025
+  title: Model-based Large Language Model Customization as Service
+  authors: Zhaomin Wu*, Jizhou Guo*, Junyi Hou, Bingsheng He, Lixin Fan, Qiang Yang
+  summary: "Llamdex lets clients adapt language models without sharing raw data. It improved domain accuracy by up to 26% over data synthesis under the same privacy constraints."
+  paper: https://aclanthology.org/2025.emnlp-main.248/
+  links:
+    Code: https://github.com/Xtra-Computing/Llamdex
+    arXiv: https://arxiv.org/abs/2410.10481
+  figure: llamdex.png
+  selected: true
+- id: psg
+  venue: arXiv
+  year: 2025
+  title: "PSG-Agent: Personality-Aware Safety Guardrail for LLM-based Agents"
+  authors: Yaozu Wu*, Jizhou Guo*, Dongyuan Li*, Henry Peng Zou, Wei-Chieh Huang, Yankai Chen, Zhen Wang, Weizhi Zhang, Yangning Li, Meng Zhang, Renhe Jiang, Philip S. Yu
+  summary: "PSG-Agent adapts safety checks to a user’s profile and tracks how risks change over a conversation."
+  paper: https://arxiv.org/abs/2509.23614
+  figure: psg_agent.png
+  selected: true
+- id: consistency
+  venue: NeurIPS
+  year: 2024
+  title: Calibrating Reasoning in Language Models with Internal Consistency
+  authors: Zhihui Xie, Jizhou Guo, Tong Yu, Shuai Li
+  summary: "We used agreement across a model’s layers to estimate how much to trust its reasoning, without additional training."
+  paper: https://arxiv.org/abs/2405.18711
+  links:
+    Code: https://github.com/zhxieml/internal-consistency
+    Poster: https://neurips.cc/media/PosterPDFs/NeurIPS%202024/93260.png
+  figure: internal_consistency.png
+  selected: true
+- id: recode
+  venue: ICLR
+  year: 2026
+  title: "RECODE-H: A Benchmark for Research Code Development with Interactive Human Feedback"
+  authors: RECODE Team, including Jizhou Guo
+  paper: https://arxiv.org/abs/2510.06186
+- id: guard
+  venue: ACL
+  year: 2026
+  title: Deep Research with Open-Domain Evaluation and Multi-Stage Guardrails for Safety
+  authors: Wei-Chieh Huang, Henry Peng Zou, Yaozu Wu, Dongyuan Li, Yankai Chen, Weizhi Zhang, Yangning Li, Angelo Zangari, Jizhou Guo, Chunyu Miao, Liancheng Fang, Langzhou He, Yinghui Li, Renhe Jiang, Philip S. Yu
+  paper: https://aclanthology.org/2026.acl-long.2010/
+  links:
+    arXiv: https://arxiv.org/abs/2510.10994
+- id: survey
+  venue: Findings of ACL
+  year: 2026
+  title: "LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey"
+  authors: Henry Peng Zou, Wei-Chieh Huang, Yaozu Wu, Jizhou Guo, Yankai Chen, Chunyu Miao, Hoang H Nguyen, Yue Zhou, Weizhi Zhang, Liancheng Fang, Hanrong Zhang, Fangxin Wang, Pengfei Zhang, Langzhou He, Yangning Li, Dongyuan Li, Renhe Jiang, Philip S. Yu
+  paper: https://aclanthology.org/2026.findings-acl.1811/
+- id: eeg
+  venue: EMBC
+  year: 2025
+  title: "Cross-Stimulus Transfer Learning: Enhancing Emotion Recognition from Visual-Auditory to Olfactory Perception"
+  authors: Jiaqi Wang, Zhengting Chen, Keyan Huang, Yifan Wu, Dian Zhang, Jizhou Guo, Xinglan Liu, Dan Peng, Baoliang Lu, Weilong Zheng
+  paper: https://pubmed.ncbi.nlm.nih.gov/41335954/

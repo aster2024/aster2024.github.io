@@ -1,0 +1,54 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.author.name }} · AI Research</title>
+  <link rel="canonical" href="https://aster2024.github.io/">
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+  <meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ site.author.name }} · AI Research">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:url" content="https://aster2024.github.io/">
+  <meta property="og:image" content="https://aster2024.github.io/{{ site.author.avatar }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@{{ site.author.twitter }}">
+  <link rel="icon" type="image/svg+xml" href="/assets/profile/aster.svg">
+  <link rel="preload" href="/assets/profile/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/profile/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/profile/home.css">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light'; } catch (_) {}
+  </script>
+  <script src="/assets/profile/home.js" defer></script>
+</head>
+<body id="about-me">
+  <a class="skip" href="#main">Skip to content</a>
+  {% include profile-icons.html %}
+  <header id="masthead">
+    <div class="wrap top">
+      <a class="brand" href="#about-me" aria-label="Jizhou Guo, home">
+        <img src="/assets/profile/aster.svg" width="34" height="34" alt="">
+        <span>Jizhou Guo</span>
+      </a>
+      <nav aria-label="Main">
+        {% for item in site.data.navigation.main %}<a href="{{ item.url }}">{{ item.title }}</a>{% endfor %}
+      </nav>
+      <button id="theme" aria-label="Dark theme" aria-pressed="false" hidden>
+        <svg class="ic moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="ic sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">{{ content }}</main>
+  <footer class="wrap">
+    <span>© 2026 {{ site.author.name }}</span>
+    <a href="#about-me">Back to top <svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a>
+  </footer>
+  {% if jekyll.environment == 'production' %}{% include analytics.html %}{% endif %}
+</body>
+</html>

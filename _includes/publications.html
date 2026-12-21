@@ -1,0 +1,36 @@
+<section class="block" id="publications" aria-labelledby="publications-title">
+  <span id="-selected-publications" class="legacy"></span>
+  <div class="heading">
+    <h2 id="publications-title">Publications</h2>
+    <div class="filters" role="group" aria-label="Publication list" hidden>
+      <button aria-pressed="true" data-filter="selected">Selected</button>
+      <button aria-pressed="false" data-filter="all">All <span>{{ site.data.research | size }}</span></button>
+    </div>
+  </div>
+  <div class="papers">
+  {% for p in site.data.research %}
+    <article id="{{ p.id }}" class="paper{% unless p.selected %} additional{% endunless %}">
+      {% if p.selected %}
+      <div class="illustration">
+        <img src="/assets/profile/figures/{{ p.id }}.svg" loading="lazy" width="240" height="150" alt="">
+      </div>
+      {% endif %}
+      <div class="citation">
+        <div class="venue">{{ p.venue }} {{ p.year }}{% if p.distinction %}<span>{{ p.distinction }}</span>{% endif %}</div>
+        <h3><a href="{{ p.paper }}">{{ p.title | escape }}</a></h3>
+        <p class="authors">{{ p.authors | escape | replace: "Jizhou Guo", "<strong>Jizhou Guo</strong>" | replace: "*", "<sup>*</sup>" }}</p>
+        {% if p.summary %}<p class="summary">{{ p.summary | escape }}</p>{% endif %}
+        <div class="resources">
+          <a href="{{ p.paper }}">Paper <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          {% for link in p.links %}<a href="{{ link[1] }}">{{ link[0] }} <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>{% endfor %}
+          {% if p.figure %}<a href="/images/{{ p.figure }}">Figure <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>{% endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+  <div class="after-papers">
+    <span>* Equal contribution</span>
+    <div><a href="{{ me.googlescholar }}">Google Scholar</a><a href="{{ me.dblp }}">DBLP</a><a href="{{ me.orcid }}">ORCID</a><a href="{{ me.researchgate }}">ResearchGate</a></div>
+  </div>
+</section>

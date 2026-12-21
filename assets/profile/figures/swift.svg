@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" fill="none">
+<rect width="240" height="150" fill="#e4f4f1"/>
+<defs><path id="lines" d="M0-4h41m-41 8h27" stroke-width="3" stroke-linecap="round"/></defs>
+<g stroke="#71afa6" stroke-width="1.7"><g transform="translate(29 27)"><use href="#lines"/><path d="M50 0C82 0 75 48 104 48"/></g>
+<g transform="translate(29 59)"><use href="#lines"/><path d="M50 0C82 0 75 16 104 16"/></g>
+<g transform="translate(29 91)"><use href="#lines"/><path d="M50 0C82 0 75 -16 104 -16"/></g>
+<g transform="translate(29 123)"><use href="#lines"/><path d="M50 0C82 0 75 -48 104 -48"/></g>
+<path d="M29 55h41m-41 8h27M79 59C111 59 104 75 133 75M150 75H188" stroke="#147e72" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g fill="#168477"><circle cx="129" cy="75" r="22" fill="#d9efea" stroke="#268e81" stroke-width="1.6"/>
+<circle cx="135" cy="75" r="22" fill="#d9efea" stroke="#268e81" stroke-width="1.6"/>
+<circle cx="141" cy="75" r="22" fill="#d9efea" stroke="#268e81" stroke-width="1.6"/>
+<circle cx="147" cy="75" r="22" fill="#d9efea" stroke="#268e81" stroke-width="1.6"/>
+<circle cx="147" cy="75" r="17"/><circle cx="196" cy="75" r="13"/></g>
+<path d="m191 75 4 4 7-8m-64 8v-8m6 15v-22m6 17v-12m6 9v-6" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

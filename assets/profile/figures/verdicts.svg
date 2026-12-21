@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" fill="none">
+<rect width="240" height="150" fill="#eaf0ff"/>
+<g stroke="#cad6f9" stroke-dasharray="2 3"><path d="M23 117H217M23 88H217M23 59H217M23 30H217"/></g>
+<path d="M50 117V47a5 5 0 0 1 5-5h40a5 5 0 0 1 5 5v70" fill="#3559bf"/>
+<path d="M140 117v-7a5 5 0 0 1 5-5h40a5 5 0 0 1 5 5v7" fill="#7095e5"/>
+<g text-anchor="middle" fill="#18336d" font-family="Arial,sans-serif">
+<g font-size="19" font-weight="bold"><text x="75" y="34">62%</text><text x="165" y="97">10%</text></g>
+<g font-size="12"><text x="75" y="134">Opus 4.6</text><text x="165" y="134">Opus 5.5</text></g></g>
+<path d="M26 117H214" stroke="#7c91bf"/>
+<path d="M112 44Q156 49 163 73m-9-4 9 5 5-9" stroke="#5067a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

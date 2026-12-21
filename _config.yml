@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Jizhou Guo"
-description              : "Jizhou Guo — Researcher in foundation models, LLM agents, and human-agent systems."
+description              : "Jizhou Guo studies pretraining data, language model evaluation and AI agents at Dots Studio, Xiaohongshu (RedNote)."
 repository               : "aster2024/aster2024.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Jizhou Guo"
   avatar           : "images/avatar.jpg"
-  bio              : "Xiaohongshu (RedNote) Dots Studio"
+  bio              : "Dots Studio, Xiaohongshu (RedNote)"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=fcBDdsYAAAAJ"
-  email            : "sjtu18640985163@sjtu.edu.cn"
+  email            : "mitsuha2021b@gmail.com"
   researchgate     : "https://www.researchgate.net/profile/Jizhou-Guo"
   uri              :
   bitbucket        :
@@ -51,7 +51,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "TheOsmanthus"
+  twitter          : "aster_blossoms"
   vine             :
   weibo            :
   xing             :
