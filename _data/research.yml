@@ -36,6 +36,7 @@
 - id: llamdex
   venue: EMNLP
   year: 2025
+  distinction: main
   title: Model-based Large Language Model Customization as Service
   authors: Zhaomin Wu*, Jizhou Guo*, Junyi Hou, Bingsheng He, Lixin Fan, Qiang Yang
   summary: "Llamdex lets clients adapt language models without sharing raw data. It improved domain accuracy by up to 26% over data synthesis under the same privacy constraints."
