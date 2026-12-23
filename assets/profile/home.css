@@ -74,6 +74,10 @@ nav a[aria-current], nav a:hover, #theme:hover, .social a:hover, h3 a:hover { co
 .social .ic { width: 18px; }
 .social a:first-child .ic { width: 22px; height: 22px; }
 .social a:last-child .ic { width: 16px; }
+.elsewhere { flex-wrap: wrap; gap: 4px 20px; margin-top: 10px; font-size: .924rem; }
+.elsewhere span { display: flex; align-items: center; gap: 7px; color: var(--muted); font-weight: 500; }
+.elsewhere .ic { width: 22px; }
+.elsewhere a { display: inline-flex; align-items: center; min-height: 28px; }
 
 /* Activity and research */
 .block, footer { border-top: 1px solid var(--line); padding-block: 40px; position: relative; }
@@ -111,7 +115,7 @@ h3 { margin: 5px 0 7px; color: var(--ink); font-size: 1.31rem; font-weight: 640;
 .resources { flex-wrap: wrap; gap: 6px 20px; margin-top: 12px; font-size: .88rem; }
 .resources .ic, footer .ic { width: .93em; height: .93em; margin-top: -.14em; }
 .additional { display: block; }
-.after-papers, .after-papers div, .elsewhere { flex-wrap: wrap; gap: 9px 20px; }
+.after-papers, .after-papers div { flex-wrap: wrap; gap: 9px 20px; }
 .after-papers { margin-top: 5px; }
 
 /* Education and service */
@@ -128,7 +132,7 @@ dd { margin-top: 4px; max-width: 78%; }
 .notes p, .beyond p { margin-top: 14px; }
 .notes ul { margin-block: 12px; padding-left: 20px; }
 .notes li + li { margin-top: 8px; }
-details, .elsewhere { margin-top: 14px; font-size: .935rem; }
+details { margin-top: 14px; font-size: .935rem; }
 .beyond p { max-width: 720px; }
 footer { padding-block: 24px 38px; }
 
@@ -166,6 +170,9 @@ footer { padding-block: 24px 38px; }
   .contact, .social { font-size: .861rem; gap: 12px 15px; }
   .contact { margin-top: 18px; }
   .social { margin-top: 12px; }
+  .elsewhere { column-gap: 14px; margin-top: 8px; font-size: .861rem; }
+  .elsewhere span { gap: 5px; }
+  .elsewhere a { min-height: 36px; }
   .contact > *, .social a { gap: 5px; }
   .social .ic { width: 16px; }
   .block { padding-block: 28px; }
