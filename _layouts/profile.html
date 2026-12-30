@@ -24,7 +24,7 @@
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light'; } catch (_) {}
   </script>
-  <script src="/assets/profile/home.js" defer></script>
+  <script src="/assets/profile/home.js?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body id="about-me">
   <a class="skip" href="#main">Skip to content</a>

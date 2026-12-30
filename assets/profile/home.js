@@ -19,25 +19,6 @@
     archives.textContent = earlier.hidden ? 'All news' : 'Recent only';
   });
 
-  const filters = document.querySelector('.filters');
-  const buttons = filters.querySelectorAll('button');
-  const more = document.querySelectorAll('.additional');
-  const applyFilter = (all) => {
-    buttons.forEach(b => b.setAttribute('aria-pressed', (b.dataset.filter === 'all') === all));
-    more.forEach(entry => entry.hidden = !all);
-  };
-  const linkedPaper = () => document.getElementById(location.hash.slice(1));
-  filters.hidden = false;
-  buttons.forEach(b => b.addEventListener('click', () => applyFilter(b.dataset.filter === 'all')));
-  applyFilter(Boolean(linkedPaper()?.matches('.additional')));
-  window.addEventListener('hashchange', () => {
-    const entry = linkedPaper();
-    if (entry?.matches('.additional[hidden]')) {
-      applyFilter(true);
-      entry.scrollIntoView();
-    }
-  });
-
   const nav = [...document.querySelectorAll('nav a')];
   const sections = nav.map(link => document.getElementById(link.hash.slice(1)));
   function showSection() {
