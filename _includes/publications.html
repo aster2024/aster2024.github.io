@@ -9,7 +9,7 @@
         <img src="/assets/profile/figures/{{ p.id }}.svg" loading="lazy" width="240" height="150" alt="">
       </div>
       <div class="citation">
-        <div class="venue">{{ p.venue }} {{ p.year }}{% if p.distinction %}<span>{{ p.distinction }}</span>{% endif %}</div>
+        <div class="venue">{{ p.venue }}{% if p.year and p.venue != "arXiv" %} {{ p.year }}{% endif %}{% if p.distinction %}<span>{{ p.distinction }}</span>{% endif %}</div>
         <h3><a href="{{ p.paper }}">{{ p.title | escape }}</a></h3>
         <p class="authors">{{ p.authors | escape | replace: "Jizhou Guo", "<strong>Jizhou Guo</strong>" | replace: "*", "<sup>*</sup>" }}</p>
         {% if p.summary %}<p class="summary">{{ p.summary | escape }}</p>{% endif %}
